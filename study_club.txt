@@ -1,0 +1,3 @@
+Sample document for a made-up study club.
+The club meets every Wednesday at 5 pm in Room 12. New members can join in the first two weeks of each semester.
+Each member presents one topic per semester. Presentations last ten minutes, followed by five minutes of questions.

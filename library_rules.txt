@@ -1,0 +1,3 @@
+Sample document for a made-up library.
+Students may borrow up to three books at a time for 14 days. A book can be renewed once if nobody else has requested it.
+The late fee is 5 rupees per book per day. The reading hall is open from 9 am to 8 pm, Monday to Saturday.
